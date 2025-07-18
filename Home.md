@@ -1,3 +1,3 @@
 Welcome to the windlands wiki!
 
-I used uTinyRipper. Ask ChatGPT for helper Unity scripts, I used a script to save top-down mugshots and entity export script.
+I used uTinyRipper. Ask ChatGPT for helper Unity scripts, namely a script to save camera snapshots and entity export script.
