@@ -3,8 +3,7 @@ Welcome to the windlands wiki!
 I used uTinyRipper (see [#1843](https://github.com/AssetRipper/AssetRipper/issues/1843)) and a little bit of editing in Unity. Ask ChatGPT for helper scripts, namely a script to save camera snapshots and coordinates export script. You also may set Maximum LOD Level to 1 in project settings.
 
 * Scripts directory: https://github.com/joric/windlands/tree/main/scripts
-* Other maps: https://joric.github.io/maps/
-* How it's done: https://github.com/joric/maps/wiki/
+* How I make maps: https://github.com/joric/maps/wiki/
 
 ## References
 
