@@ -5,6 +5,10 @@ I used uTinyRipper (see [#1843](https://github.com/AssetRipper/AssetRipper/issue
 * Scripts directory: https://github.com/joric/windlands/tree/main/scripts
 * How I make maps: https://github.com/joric/maps/wiki/
 
+## Disclaimer
+
+I do not own Windlands or Windlands 2 all data belongs to their respective owners.
+
 ## References
 
 * Reddit: https://www.reddit.com/r/OculusQuest/comments/1l0nhla/7_years_later_windlands_2_still_worth_playing_in/
