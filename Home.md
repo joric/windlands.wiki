@@ -1,13 +1,15 @@
 Welcome to the windlands wiki!
 
+## Disclaimer
+
+This project is public domain. I do not own Windlands or Windlands 2, all data belongs to their respective owners.
+
+## Development
+
 I used uTinyRipper (see [#1843](https://github.com/AssetRipper/AssetRipper/issues/1843)) and a little bit of editing in Unity. Ask ChatGPT for helper scripts, namely a script to capture camera view and coordinates export script.
 
 * Scripts directory: https://github.com/joric/windlands/tree/main/scripts
 * How I make maps: https://github.com/joric/maps/wiki/
-
-## Disclaimer
-
-This project is public domain. I do not own Windlands or Windlands 2, all data belongs to their respective owners.
 
 ## References
 
