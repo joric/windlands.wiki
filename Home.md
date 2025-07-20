@@ -7,7 +7,7 @@ I used uTinyRipper (see [#1843](https://github.com/AssetRipper/AssetRipper/issue
 
 ## Disclaimer
 
-I do not own Windlands or Windlands 2 all data belongs to their respective owners.
+This a fun project. I do not own Windlands or Windlands 2 all data belongs to their respective owners.
 
 ## References
 
