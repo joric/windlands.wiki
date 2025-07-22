@@ -6,7 +6,7 @@ This project is public domain. I do not own Windlands or Windlands 2, all data b
 
 ## Development
 
-I used AssetRipper on apk (uTinyRipper works for PC version, see [#1843](https://github.com/AssetRipper/AssetRipper/issues/1843)) and a little bit of fixing broken textures in Unity to export pictures. I used Unity scripting to capture camera view and export coordinates.
+I used AssetRipper on apk (uTinyRipper works for PC version, see [#1843](https://github.com/AssetRipper/AssetRipper/issues/1843)) to export game data. It needs and a little bit of fixing broken textures in Unity. I also used Unity scripting to capture camera view and export coordinates.
 
 * Scripts directory: https://github.com/joric/windlands/tree/main/scripts
 * How I make maps: https://github.com/joric/maps/wiki/
