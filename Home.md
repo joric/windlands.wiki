@@ -1,5 +1,9 @@
 Welcome to the windlands wiki!
 
+* Live map (maptalks): https://joric.github.io/windlands/
+* Live map (leaflet): https://joric.github.io/windlands/leaflet.html
+* Source code: https://github.com/joric/windlands/
+
 ## Disclaimer
 
 This project is public domain. I do not own Windlands or Windlands 2, all data belongs to their respective owners.
