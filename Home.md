@@ -18,4 +18,5 @@ Use AssetRipper on apk (uTinyRipper works for PC version, see [#1843](https://gi
 
 ## References
 
-* Reddit: https://www.reddit.com/r/OculusQuest/comments/1l0nhla/7_years_later_windlands_2_still_worth_playing_in/
+* https://www.reddit.com/r/OculusQuest/comments/1l0nhla/7_years_later_windlands_2_still_worth_playing_in/
+* https://www.reddit.com/r/oculus/comments/5a1uaq/windlands_dev_says_tutorial_video_infringes_on/
