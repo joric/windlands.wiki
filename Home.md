@@ -14,7 +14,7 @@ Use AssetRipper on apk (uTinyRipper works for PC version, see [#1843](https://gi
 
 * Live map: https://joric.github.io/windlands/
 * Scripts directory: https://github.com/joric/windlands/tree/main/scripts
-* How I make maps: https://github.com/joric/maps/wiki/
+* The script in question: https://github.com/joric/windlands/blob/main/scripts/TiledScreenshotTool.cs
 
 ## References
 
