@@ -14,7 +14,13 @@ Use AssetRipper on apk (uTinyRipper works for PC version, see [#1843](https://gi
 
 * Live map: https://joric.github.io/windlands/
 * Scripts directory: https://github.com/joric/windlands/tree/main/scripts
-* The script in question: https://github.com/joric/windlands/blob/main/scripts/TiledScreenshotTool.cs
+* Script to export tileset: https://github.com/joric/windlands/blob/main/scripts/TiledScreenshotTool.cs
+
+To export objects coordinates use this script:
+
+* https://github.com/joric/windlands/blob/main/scripts/EntitiesTool.cs
+
+Put it into Assets/EntitiesTool.cs, wait until Unity compiles it, then run Tools - Entities Tool from the unity menu. UI is pretty self-explanatory.
 
 ## References
 
