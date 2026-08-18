@@ -20,7 +20,7 @@ To export objects coordinates to json, use this script:
 
 * https://github.com/joric/windlands/blob/main/scripts/EntitiesTool.cs
 
-Put it into `Assets/EntitiesTool.cs`, wait until Unity compiles it, then run Tools - Entities Tool from the unity menu.
+Put it into `Assets/EntitiesTool.cs`, wait until Unity compiles it, then run Tools - Entities Tool from the app menu.
 
 ## References
 
