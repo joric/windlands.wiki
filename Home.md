@@ -22,6 +22,8 @@ To export objects coordinates to json, use this script:
 
 Put it into `Assets/Editor/EntitiesTool.cs`, wait until Unity compiles it, then run Tools - Entities Tool from the Unity menu.
 
+To make it export hidden objects, remove `&& child.gameObject.activeInHierarchy` from code.
+
 ## References
 
 * https://www.reddit.com/r/OculusQuest/comments/1l0nhla/7_years_later_windlands_2_still_worth_playing_in/
