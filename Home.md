@@ -22,7 +22,7 @@ To export objects coordinates to json, use this script:
 
 Put it into `Assets/Editor/EntitiesTool.cs`, wait until Unity compiles it, then run Tools - Entities Tool from the Unity menu.
 
-To make it export hidden objects, remove `&& child.gameObject.activeInHierarchy` from code.
+To make it export hidden objects, remove `&& child.gameObject.activeInHierarchy` from the code.
 
 ## References
 
